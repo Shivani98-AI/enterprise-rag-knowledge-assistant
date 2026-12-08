@@ -114,7 +114,7 @@ Try the included sample file `sample_data/company_handbook.txt`.
 ## 6. Run tests
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
 The tests cover text chunking, basic extraction, SQLite storage and vector ranking.
