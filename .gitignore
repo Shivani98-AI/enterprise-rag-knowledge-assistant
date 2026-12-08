@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+
+# Local database and generated data
+data/
+*.sqlite3
+*.db
+
+# macOS
+.DS_Store
+
+# Testing and editor files
+.pytest_cache/
+.vscode/
+.idea/

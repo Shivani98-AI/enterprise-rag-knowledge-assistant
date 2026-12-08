@@ -1,0 +1,23 @@
+COMPANY HANDBOOK - DEMO DATA
+
+Annual Leave
+Full-time employees receive 20 days of annual leave per calendar year.
+Annual leave requests should be submitted to the employee's manager at least
+five working days before the requested start date.
+
+Sick Leave
+Employees receive 10 days of paid sick leave per calendar year.
+For absences longer than two consecutive working days, employees should provide
+a medical certificate to Human Resources.
+
+Working Hours
+The standard working day is 9:30 AM to 6:00 PM, Monday to Friday.
+Employees should coordinate flexible working arrangements with their manager.
+
+Expense Reimbursement
+Business expenses must be submitted with receipts within 30 days of purchase.
+Manager approval is required for individual expenses above INR 5,000.
+
+IT Support
+Employees can contact the internal IT support team through the company helpdesk.
+This demo handbook intentionally contains no passwords or confidential credentials.
