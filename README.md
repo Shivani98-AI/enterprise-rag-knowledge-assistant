@@ -167,3 +167,7 @@ Before using it with real client data, add:
 
 The local models are small to fit the target hardware. They may make mistakes. Always
 verify answers against the cited source documents.
+
+## Application Demo
+
+![Enterprise Knowledge Assistant](screenshots/Application%20demo%20screenshot.png)
